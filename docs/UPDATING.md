@@ -43,7 +43,7 @@ curl -fsSL https://sm-me-dev.github.io/helix/install.sh | sh
 Or specify an exact version:
 
 ```sh
-curl -fsSL https://sm-me-dev.github.io/helix/install.sh | sh -s -- --version 0.2.0
+curl -fsSL https://sm-me-dev.github.io/helix/install.sh | sh -s -- --version 0.2.1
 ```
 
 _Note: Your project worktrees and configuration are never touched during upgrades._

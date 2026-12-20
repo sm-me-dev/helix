@@ -7,7 +7,7 @@ Helix v2 provides a progressive-disclosure coding loop, guarded writes, quaranti
 For npm, install with Node.js **>= 26.4**:
 
 ```sh
-npm install --global @sm-me-dev/helix@0.2.0
+npm install --global @sm-me-dev/helix@0.2.1
 ```
 
 Standalone bundles include Node.js. See [Installation](INSTALL.md) for Homebrew, Scoop, Winget, and platform archives.

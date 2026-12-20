@@ -16,6 +16,7 @@ Helix is an AI coding harness and execution engine built around progressive disc
 - [Evidence](EVIDENCE.md) — generated token-cost measurements and their methods.
 - [Benchmark methodology](benchmarks/methodology.md), [results](benchmarks/results.md), and [limitations](benchmarks/limitations.md) — experimental findings with scope and caveats.
 - [Architectural decisions](DECISIONS.md) — dated decision and verification record.
+- [Security audit](AUDIT-2026-10-11.md) — findings and remediation status.
 
 ## Operations and development
 

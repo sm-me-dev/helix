@@ -5,7 +5,7 @@
 class Helix < Formula
   desc "AI coding harness with progressive context, quarantined knowledge, and multi-model execution"
   homepage "https://github.com/sm-me-dev/helix"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do

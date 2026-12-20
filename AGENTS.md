@@ -7,6 +7,7 @@ Helix is an AI coding harness. The product is the generated file pack
 
 ```sh
 npm run lint && npm run typecheck && npm test
+node .helix/gate.mjs
 ```
 
 Keep every commit green. Small commits, Conventional Commits.

@@ -8,7 +8,7 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = fileURLToPath(new URL("..", import.meta.url));
 const PKG = JSON.parse(readFileSync(join(ROOT, "package.json"), "utf8"));
-const VERSION = PKG.version || "0.2.0";
+const VERSION = PKG.version || "0.2.1";
 const SITE_DIR = join(ROOT, "site");
 
 mkdirSync(SITE_DIR, { recursive: true });

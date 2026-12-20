@@ -1,6 +1,6 @@
 # Distribution and packaging
 
-Helix v0.2.0 is distributed as an npm package and through versioned standalone artifacts and package-manager manifests. Release metadata is kept in `package.json`, `Formula/helix.rb`, `manifests/scoop/helix.json`, and `manifests/winget/sm-me-dev.Helix.yaml`.
+Helix v0.2.1 is distributed as an npm package and through versioned standalone artifacts and package-manager manifests. Release metadata is kept in `package.json`, `Formula/helix.rb`, `manifests/scoop/helix.json`, and `manifests/winget/sm-me-dev.Helix.yaml`.
 
 ## Installation channels
 

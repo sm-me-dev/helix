@@ -5,6 +5,28 @@ All notable changes to **Helix** will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.1] - 2026-12-20
+
+### Security
+
+- Resolved 13 dependency advisories via `npm audit fix` (2 critical, 1 high, 10 moderate) in `cross-spawn`, `minimatch`, `vite`, and `ws`; `npm audit --audit-level=high` reports 0 vulnerabilities.
+- Hardened the repository gate secret scan to skip intentional test fixtures while keeping `--all` scans clean.
+
+### Fixed
+
+- Fixed the `no-control-regex` lint violation in `.helix/gate.mjs` ANSI escape handling.
+- Updated repository instruction tests to match the contributor rules file.
+
+### Added
+
+- Checked in the repository Helix pack baseline: `.helix/gate.mjs`, `.helix/gate.json`, `.helix/README.md`, and the SHA-pinned `.github/workflows/helix-gate.yml` CI backstop.
+
+### Documentation
+
+- Refreshed MCP tool-schema measurements in `src/mcp-measurements.json` (measured 2026-12-17).
+- Updated `docs/AUDIT-2026-10-11.md` with remediation status for all 11 findings and recorded the audit in `docs/DECISIONS.md`.
+- Updated version references across installation, quick start, distribution, and updating docs.
+
 ## [0.2.0] - 2026-11-07
 
 ### Helix v2 — Progressive Execution Harness

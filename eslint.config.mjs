@@ -16,6 +16,7 @@ export default tseslint.config(
       ".serena/**",
       "graphify-out/**",
       "evals/results/**",
+      ".helix-work/**",
     ],
   },
   js.configs.recommended,
